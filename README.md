@@ -36,7 +36,7 @@ Tudo isso de forma rápida e estilizada, com uma interface moderna e responsiva.
 3. O JavaScript:
    - Faz uma requisição `fetch` para a **IMDb API**: 
      ```
-     https://imdb.iamidiotareyoutoo.com/search?q={filme}
+     https://imdb.iamidiotareyoutoo.com/justwatch?q=${filme}
      ```
    - Processa os dados retornados e cria cards para cada resultado.
    - 
