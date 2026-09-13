@@ -1,8 +1,8 @@
 
 function BuscarFilme(filme) {
 
-    const url = `https://imdb.iamidiotareyoutoo.com/search?q=${filme}`;
-
+    const url = `https://imdb.iamidiotareyoutoo.com/justwatch?q=${filme}`;
+    
     fetch(url)
         .then(response => response.json())
         .then(data => {
